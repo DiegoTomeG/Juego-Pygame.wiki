@@ -1,1 +1,1 @@
-Welcome to the Juego-Pygame wiki!
+GUI es la definición de una interfaz entre la persona y la máquina, permiten que se visualicen de mejor manera los elementos de un programa relacionándolos con gráficos. En esta actividad realizamos un programa en Python para que en la raspberry Pi se visualice un pequeño juego de 800x600 pixeles para ello ocupamos la herramienta PyQT que emplea un lenguaje flexible, accesible y sencillo de manejar.
