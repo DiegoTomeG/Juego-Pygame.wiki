@@ -1,1 +1,1 @@
-El desarollo de esta actividad nos permitio observar como funcionan las interfaces graficas de usuario dentro de la Raspberry Pi utilizando el lenguaje  python en PyQT. 
+El desarollo de esta actividad nos permitio observar como funcionan las interfaces graficas de usuario dentro de la Raspberry Pi utilizando el lenguaje  python en PyQT. Las ventajas que un enotorno de este tipo son tiene son multiples pero principalmente mejoran la visualizacion siendo mayormente llamativa y atractiva para el usuario.
